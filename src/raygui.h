@@ -5037,6 +5037,9 @@ void GuiLoadStyleFromMemory(const unsigned char *fileData, int dataSize)
                 }
             }
 
+            // NOTE: Styles saved with raylib default font can have all advanceX set to 0, use the glyphs width instead
+            if (font.glyphs[0].advanceX == 0) for (int i = 0; i < font.glyphCount; i++) font.glyphs[i].advanceX = (int)font.recs[i].width;
+
 #if defined(RAYGUI_FONT_ICONS_BAKING)
             // Font atlas image icons baking
             Rectangle updatedWhiteRec = { 0 };
