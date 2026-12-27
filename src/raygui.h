@@ -3867,7 +3867,7 @@ int GuiListViewEx(Rectangle bounds, char **text, int count, int *scrollIndex, in
     if (focus != NULL) *focus = itemFocused;
     if (scrollIndex != NULL) *scrollIndex = startIndex;
 
-    if (prevActive != *active) result = RESULT_CHANGED;
+    if ((active != NULL) && prevActive != *active) result = RESULT_CHANGED;
 
     return result;
 }
