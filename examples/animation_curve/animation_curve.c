@@ -11,7 +11,7 @@
 *
 *   LICENSE: zlib/libpng
 *
-*   Copyright (c) 2023-2026 Pierre Jaffuer (@smallcluster) and Ramon Santamaria (@raysan5)
+*   Copyright (c) 2023-2027 Pierre Jaffuer (@smallcluster) and Ramon Santamaria (@raysan5)
 *
 **********************************************************************************************/
 

@@ -11,7 +11,7 @@
 *
 *   LICENSE: zlib/libpng
 *
-*   Copyright (c) 2015-2026 Ramon Santamaria (@raysan5)
+*   Copyright (c) 2015-2027 Ramon Santamaria (@raysan5)
 *
 **********************************************************************************************/
 

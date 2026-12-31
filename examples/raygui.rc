@@ -13,7 +13,7 @@ BEGIN
       VALUE "FileDescription", "raygui application (www.raylib.com)"
       VALUE "FileVersion", "5.0.0"
       VALUE "InternalName", "raygui app"
-      VALUE "LegalCopyright", "(c) 2026 Ramon Santamaria (@raysan5)"
+      VALUE "LegalCopyright", "(c) 2027 Ramon Santamaria (@raysan5)"
       //VALUE "OriginalFilename", "raygui_app.exe"
       VALUE "ProductName", "raygui app"
       VALUE "ProductVersion", "5.0.0"
