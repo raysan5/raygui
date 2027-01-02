@@ -287,7 +287,7 @@
 *       0.8 (27-Aug-2015) Initial release. Implemented by Kevin Gato, Daniel Nicolás and Ramon Santamaria
 *
 *   DEPENDENCIES:
-*       raylib 6.2  - Inputs reading (keyboard/mouse), shapes drawing, font loading and text drawing
+*       raylib 6.5  - Inputs reading (keyboard/mouse), shapes drawing, font loading and text drawing
 *
 *   STANDALONE MODE:
 *       By default raygui depends on raylib mostly for the inputs and the drawing functionality but that dependency can be disabled
@@ -4263,7 +4263,7 @@ int GuiColorPickerHSV(Rectangle bounds, const char *text, Vector3 *colorHsv)
     Rectangle boundsHue = { (float)bounds.x + bounds.width + GuiGetStyle(COLORPICKER, HUEBAR_PADDING), (float)bounds.y, (float)GuiGetStyle(COLORPICKER, HUEBAR_WIDTH), (float)bounds.height };
 
     // Always update and draw the hue bar, otherwise it skips a frame and
-    // blinks while the color panel returns RESULT_CHANGED.
+    // blinks while the color panel returns RESULT_CHANGED
     int hueResult = GuiColorBarHue(boundsHue, NULL, &colorHsv->x);
     if (result == RESULT_NONE) result = hueResult;
 
@@ -5387,7 +5387,6 @@ int GuiGetTextWidth(const char *text)
 
     return maxWidth;
 }
-
 
 //----------------------------------------------------------------------------------
 // Module Internal Functions Definition
